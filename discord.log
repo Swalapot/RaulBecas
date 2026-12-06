@@ -1,0 +1,7 @@
+[2026-12-04 20:46:24] [INFO    ] discord_bot: Opus loaded successfully: /nix/store/y8y7k8apygqxbdylmznqkjzh7a9y3bj5-libopus-1.5.2/lib/libopus.so.0
+[2026-12-04 20:46:24] [INFO    ] discord_bot: Loaded extension 'general'
+[2026-12-04 20:46:24] [INFO    ] discord_bot: Loaded extension 'owner'
+[2026-12-04 20:46:24] [INFO    ] discord_bot: Loaded extension 'template'
+[2026-12-04 20:46:24] [ERROR   ] discord_bot: Failed to load extension moderation: ExtensionFailed: Extension 'cogs.moderation' raised an error: IndentationError: unexpected indent (moderation.py, line 241)
+[2026-12-04 20:46:24] [ERROR   ] discord_bot: Failed to load extension fun: ExtensionFailed: Extension 'cogs.fun' raised an error: IndentationError: unexpected indent (fun.py, line 103)
+[2026-12-04 20:46:25] [INFO    ] discord_bot: Slash commands synced
